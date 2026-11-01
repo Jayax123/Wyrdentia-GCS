@@ -270,6 +270,505 @@
 			"points": 1
 		},
 		{
+			"id": "prw8fz5PBqNsi_sYJ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 114 Spells.spl",
+				"id": "pbzhVxDrHKW-WNPhf"
+			},
+			"name": "Body of Glass",
+			"reference": "PY114:18",
+			"tags": [
+				"Glass"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Glass"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "9",
+			"maintenance_cost": "4",
+			"casting_time": "5 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Flesh to Glass"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (glass)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p1JPlGleoiNqSi2EQ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 114 Spells.spl",
+				"id": "p0TpV8A4DTR7nVzuh"
+			},
+			"name": "Flesh to Glass",
+			"reference": "PY114:18",
+			"tags": [
+				"Glass"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Glass"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "12",
+			"casting_time": "2 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Create Sand"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Earth to Stone"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (glass)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pM8_xRL4ztmq9l381",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 114 Spells.spl",
+				"id": "pQ4JFTHg1Sj6GESpM"
+			},
+			"name": "Glass Missile",
+			"reference": "PY114:18",
+			"tags": [
+				"Glass"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Glass"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "Varies",
+			"casting_time": "1-3 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Create Sand"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (glass)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pW9z2vXAxXNpCbkHr",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 114 Spells.spl",
+				"id": "pZmdC2pg1xN6CzHlq"
+			},
+			"name": "Glass Vision",
+			"reference": "PY114:19",
+			"tags": [
+				"Glass"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Glass"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "30 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Earth"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (glass)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pVt-WqeZfbMViU0lY",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 114 Spells.spl",
+				"id": "pDCLFSDS_pmo5BhwH"
+			},
+			"name": "Glasswraith",
+			"reference": "PY114:19",
+			"tags": [
+				"Glass"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Glass"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "5",
+			"maintenance_cost": "3",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Body of Glass"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (glass)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pkGM66uxNvzIhPide",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 114 Spells.spl",
+				"id": "p_IDfAZ7StV2ptTLJ"
+			},
+			"name": "Rain of Glass",
+			"reference": "PY114:19",
+			"tags": [
+				"Glass"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Glass"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "1",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Glass Missle"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (glass)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "pvsYJwGaBxFbPO3Md",
 			"source": {
 				"library": "/gcs_user_library",
@@ -715,6 +1214,58 @@
 			"points": 1
 		},
 		{
+			"id": "pTNBZd4oPK9D7NMJe",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pms9q6pXG2fhCfahC"
+			},
+			"name": "Analyze Heredity",
+			"reference": "BT30",
+			"difficulty": "iq/h",
+			"college": [
+				"Knowledge"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Information",
+			"casting_cost": "3",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": false,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Seeker"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Sense Life"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "pA1Piah1vGjzX03oT",
 			"source": {
 				"library": "/gcs_user_library",
@@ -754,6 +1305,3966 @@
 						"quantity": {
 							"compare": "at_least",
 							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "po_MX1e5kbzfKkJdK",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "px1ehCWIdhOJTugcC"
+			},
+			"name": "Genomancy",
+			"reference": "BT31",
+			"difficulty": "iq/h",
+			"college": [
+				"Knowledge"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Information",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Analyze Heredity"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "college",
+						"has": true,
+						"qualifier": {
+							"compare": "contains",
+							"qualifier": "Healing"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "college",
+						"has": true,
+						"qualifier": {
+							"compare": "contains",
+							"qualifier": "Body Control"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p-apTkiDFH9xvYGtU",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pd46SK6tH8u6wXurX"
+			},
+			"name": "Ease Labor",
+			"reference": "BT31",
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "4",
+			"maintenance_cost": "2",
+			"casting_time": "6 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Lend Vitality"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pW795NPPSrOr-L0OM",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "piJSQXBh2zEQU0hjV"
+			},
+			"name": "Create Chimera",
+			"reference": "BT31",
+			"difficulty": "iq/h",
+			"college": [
+				"Enchantment"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "20/embryo",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Analyze Heredity"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Enchant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Alter Body"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Lightning"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pMhtskw3dos2tjL0L",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pbzhVxDrHKW-WNPhf"
+			},
+			"name": "Alcohol Tolerance",
+			"reference": "PY001:4",
+			"tags": [
+				"Body Control",
+				"Food",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control",
+				"Food",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1 (If the subject has Alcohol Intolerance the cost is 2)",
+			"maintenance_cost": "1",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (body control)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (food)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pj1jOyYIXZg7JS6Bn",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "p44BwWY4TToQ23MOz"
+			},
+			"name": "Alter Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "2-3",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Analyze Poison"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						},
+						"same_power_source": true
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pXGRvvRRXu8yjxl2e",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pRiYgduIxX_7MB7aB"
+			},
+			"name": "Analyze Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Information",
+			"resist": "Obscure Poison",
+			"casting_cost": "2",
+			"casting_time": "1 minute",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Detect Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pbn2L3uDUQvwDZSQL",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "psejx0XJALNDhbBob"
+			},
+			"name": "Apply Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Detect Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p17MbTshwNL9XBaNL",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pVmQqAPvaVfiNMWwW"
+			},
+			"name": "Decrease Potency",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Slow Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pjqVxym6mZEhRkc07",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pm3VxHWRq4QbGpofn"
+			},
+			"name": "Extract Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Varies",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pibZx5Tj1VPSpi-4L",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pre-taEoLqGkpJLUW"
+			},
+			"name": "Glandular Rupture",
+			"reference": "PY001:6",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "5",
+			"casting_time": "3 sec",
+			"duration": "Instantaneous",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Poisoning"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ppCYTz0N9DVpGAzcB",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pgVkVWeoN62ys6zkC"
+			},
+			"name": "Ignite Poison",
+			"reference": "PY001:6",
+			"tags": [
+				"Fire",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fire",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "HT",
+			"casting_cost": "1-5",
+			"casting_time": "1-5 sec",
+			"duration": "10 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Create Fire"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Shape Fire"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pVC8cgMIlyw6vr7SU",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "p93xlOihsvxXhfRT9"
+			},
+			"name": "Increase Potency",
+			"reference": "PY001:7",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Slow Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ptWuQGHyiZYsvNjUc",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pQ8igi2t8BNxDO0a1"
+			},
+			"name": "Seek Poison",
+			"reference": "PY001:8",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Information",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pR_BxRFPS26EzKINh",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pLGWoxPUxd9o7HYHE"
+			},
+			"name": "Slow Poison",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 Day",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pzbJiwlSNaPPmjIfH",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pO1X_uvNr0NQKqeQj"
+			},
+			"name": "Obscure Poison",
+			"reference": "PY001:7",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Analyze Poison, Detect Poison, and Seek Poison",
+			"casting_cost": "3",
+			"maintenance_cost": "1",
+			"casting_time": "5 sec",
+			"duration": "10 hours",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "phXs97g0eSUud-5Sk",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pcEnqNe3_tQPun5kf"
+			},
+			"name": "Phantasmal Poison",
+			"reference": "PY001:7",
+			"tags": [
+				"Illusion and Creation",
+				"Poison"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Illusion and Creation",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "4",
+			"maintenance_cost": "2",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Apply Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Phantom"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ppY9J0-SGkFcLLKFa",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pL_4lw3x7r23sfZYN"
+			},
+			"name": "Spit Venom",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "2",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pS3mvZp23xoN4Xq2h",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pRHI1bzDEEmpPM-is"
+			},
+			"name": "Toxic Ball",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "2-6",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Poison Jet"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pS3UrSxtJjPQHoSqq",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pHKsP6UYI3cQDD0yW"
+			},
+			"name": "Venom Missile",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "2",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Apply Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pOqBKuu6r5PKI5L4h",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pErvS0xQ3ycxEujur"
+			},
+			"name": "Venomous Intoxication",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"resist": "HT",
+			"casting_cost": "4",
+			"maintenance_cost": "3",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Alcohol Tolerance"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Decrease Potency"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pJzE-qhHtXnAsENs8",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pRP6zNc9fzl169-w0"
+			},
+			"name": "Poison Cloud",
+			"reference": "PY001:7",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "1-5",
+			"maintenance_cost": "Same",
+			"casting_time": "1-5 sec",
+			"duration": "10 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Stench"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p3BKmVicdQheQVKaJ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pN7HUqqMY8AJITdXc"
+			},
+			"name": "Poison Jet",
+			"reference": "PY001:8",
+			"tags": [
+				"Illusion and Creation",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1-3",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Water Jet"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 4
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p-g3Ft1_LP_ThOjfe",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pKYVH0645eCINAyBF"
+			},
+			"name": "Poison Touch",
+			"reference": "PY001:8",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Melee",
+			"casting_cost": "1-3",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "Until Resisted",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 6
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p9fTWyV2DXaM1PGYA",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 1 Spells.spl",
+				"id": "pqR5fY_yd9j8VAsPr"
+			},
+			"name": "Poisoning",
+			"reference": "PY001:8",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Resisted as normal for the poison",
+			"casting_cost": "3",
+			"casting_time": "5 sec",
+			"duration": "Instantaneous",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Venom Missile"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pSqzVmp66carK7Lvp",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pbzhVxDrHKW-WNPhf"
+			},
+			"name": "Alloy Metal",
+			"reference": "PY91:22",
+			"tags": [
+				"Making and Breaking",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Making & Breaking",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "5/pound (min 3)",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (making & breaking)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pqnDeu1Q5RkEd4Qy_",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pc_zxILFgecppzDJY"
+			},
+			"name": "Hellspawn",
+			"reference": "BT32",
+			"local_notes": "Resisted by mother's Will",
+			"difficulty": "iq/h",
+			"college": [
+				"Necromancy"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "20",
+			"casting_time": "5 min",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Summon Demon"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pheNg2dA9tLs4ewNU",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pejeeXzYG2g8hCg0B"
+			},
+			"name": "Spellgraft",
+			"reference": "BT32",
+			"difficulty": "iq/vh",
+			"college": [
+				"Enchantment"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Enchantment",
+			"casting_cost": "1/2 item cost",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Enchant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pGgnGyN06vlECGLQI",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "p6wZI3fJ8IG5-ob7U"
+			},
+			"name": "Anvil Strike",
+			"reference": "PY91:23",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missile",
+			"casting_cost": "varies",
+			"casting_time": "varies",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Teleport"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Rain of Shards"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pw8CF9ki6fThb8lIl",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pIOfgS6PRJdJjRQpo"
+			},
+			"name": "Warp Fetus",
+			"reference": "BT33",
+			"local_notes": "Resisted by mother's HT",
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1 per -10 points",
+			"casting_time": "10 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": false,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Strike Barren"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Wither Limb"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pmKvA6vecZmaYvv9t",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pa5aowCe6XLpVJsDb"
+			},
+			"name": "Transfer Pregnancy",
+			"reference": "BT32",
+			"local_notes": "Resisted by HT; Cost: 2x if to or from artificial container, 3x if recipient is male",
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "4+",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Remove Fetus"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (body control)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pKGLzs5V1J8W6KbqQ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pR27fKroHWB2VcUak"
+			},
+			"name": "Arrow",
+			"reference": "PY91:23",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missile",
+			"casting_cost": "Any",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Create Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pbm2A8EvBedEP8Ud4",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pRAi1KsGokUSdITCf"
+			},
+			"name": "Bloody Iron",
+			"reference": "PY91:23",
+			"tags": [
+				"Metal",
+				"Necromancy"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal",
+				"Necromancy"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular/R-HT",
+			"casting_cost": "2",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Move Metalo"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pS8z_yHavMu5QVOte",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pQQB6wJJR8R3LMVOV"
+			},
+			"name": "Blunderbuss",
+			"reference": "PY91:23",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missile",
+			"casting_cost": "Any",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Arrow"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pKbQqX01DhUujQezj",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "p-kibvsyBifYEyo6y"
+			},
+			"name": "Celestial Shotgun",
+			"reference": "PY91:24",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2 (min 4)",
+			"maintenance_cost": "same",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Blunderbuss"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pDAlKFTJIFtrNlCpF",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/Bio-Tech Spells.spl",
+				"id": "pmAn8tEbUOh_8McHT"
+			},
+			"name": "Accelerate Pregnancy",
+			"reference": "BT30",
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "20+10/2x",
+			"casting_time": "20 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Haste"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Ease Labor"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "py8VtH1GYsRLAAu7g",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pe3fz3F-j_ItUm8pj"
+			},
+			"name": "Conjure Shield",
+			"reference": "PY91:24",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "varies",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Create Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p4mENbeuWbJribWFF",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pxE_AhxiWjDgKSEMC"
+			},
+			"name": "Control Metal Elemental",
+			"reference": "PY91:27",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular/R-ST or Will",
+			"casting_cost": "Special",
+			"maintenance_cost": "Special",
+			"casting_time": "2 sec",
+			"duration": "1 min.",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Summon Metal Elemental"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pbCRzUvrWJuGa5eHB",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pS4xm1cJNRVBtxC3f"
+			},
+			"name": "Create Metal",
+			"reference": "PY91:24",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "varies",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Stone to Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pDoi7tQo51cTAB0_K",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pvhoL5j0AcJf_8V7r"
+			},
+			"name": "Create Metal Elemental",
+			"reference": "PY91:27",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "Special",
+			"maintenance_cost": "-",
+			"casting_time": "Special",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Control Metal Elemental"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pOteCjaf4MDhV05EJ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "peZPaorwWEaB53kEo"
+			},
+			"name": "Essential Metal",
+			"reference": "PY91:24",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "12/cubic yard",
+			"casting_time": "30 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "college",
+						"has": true,
+						"qualifier": {
+							"compare": "contains",
+							"qualifier": "metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 6
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pr57dOHPFOZE4d6hL",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "p4VxoDgHF8VdNNlU5"
+			},
+			"name": "Flesh to Metal",
+			"reference": "PY91:25",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular/R-HT",
+			"casting_cost": "varies",
+			"casting_time": "5 sec",
+			"duration": "Permanent",
+			"points": 1
+		},
+		{
+			"id": "p-v7_fK5HMF0Al16x",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pP3srwJiXz_2dnXe5"
+			},
+			"name": "Identify Metal",
+			"reference": "PY91:25",
+			"tags": [
+				"Knowledge",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Knowledge",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Info",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Seek Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p3XlMo7Zi_4q7Q0gA",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pxidJ2Obd_nxA-Guo"
+			},
+			"name": "Metal to Flesh",
+			"reference": "PY91:25",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "10",
+			"casting_time": "5 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Flesh to Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pMED8xLRpbAAFWjXX",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pSHQKu7he017WcZ-e"
+			},
+			"name": "Metal to Stone",
+			"reference": "PY91:25",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Earth",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "6/cubic yard",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": false,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "college",
+						"has": true,
+						"qualifier": {
+							"compare": "contains",
+							"qualifier": "Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 4
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Stone Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pHtcd1myPuZiBGN_x",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pO_Uke5bmpSpWUR5X"
+			},
+			"name": "Move Metal",
+			"reference": "PY91:25",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "varies",
+			"maintenance_cost": "half",
+			"casting_time": "1 sec",
+			"duration": "10 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pNaCX4-m_D6pDQMN5",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pRMkft_2YJhdnyc2H"
+			},
+			"name": "Purify Metal",
+			"reference": "PY91:26",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2",
+			"casting_time": "39 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Restore Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "puk357yEjeJRRC3nj",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pfUL9X7AxxBHR2y5M"
+			},
+			"name": "Rain of Shards",
+			"reference": "PY91:26",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2 (min 4)",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Celestial Shotgun"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pXy3tqo4aunAZWr4j",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pt-9BmVL5ZbwIOciX"
+			},
+			"name": "Restore Metal",
+			"reference": "PY91:26",
+			"tags": [
+				"Making & Breaking",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Making & Breaking",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "5/pound",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Rust"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pV-E4UzXx-gV5zmQ9",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pnSo1EYw2EfWpvgbF"
+			},
+			"name": "Rust",
+			"reference": "PY91:27",
+			"tags": [
+				"Making and Breaking",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Making & Breaking",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular/R-HT-4",
+			"casting_cost": "varies",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (making & breaking)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Create Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pkz1cmqxnphVzzLQJ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pngpFDD1sjf_abtS9"
+			},
+			"name": "Seek Metal",
+			"reference": "PY91:27",
+			"tags": [
+				"Knowledge",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Knowledge",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Info",
+			"casting_cost": "3",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "Instant",
+			"points": 1
+		},
+		{
+			"id": "psgxG0KSYHllYMsw9",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "p-xhY9Lp2-8bSP9h0"
+			},
+			"name": "Sharpen Blade",
+			"reference": "PY91:27",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p39aO3u91WVNruhpI",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "p4ra9VBlXIlzxJnJk"
+			},
+			"name": "Smelt Ore",
+			"reference": "PY91:27",
+			"tags": [
+				"Making & Breaking",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Making & Breaking",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "3/pound (min 3)",
+			"casting_time": "10 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Earth"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pgAA-n2E-btMi5_OZ",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pHM8qAr76Nhw5Ckym"
+			},
+			"name": "Stone to Metal",
+			"reference": "PY91:27",
+			"tags": [
+				"Earth",
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Earth",
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "3/cubic yard (min 3)",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (earth)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Shape Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pgVk5cECBIdP0OL0f",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "piToIelkOK1qmc2cL"
+			},
+			"name": "Summon Metal Elemental",
+			"reference": "PY91:27",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "Special",
+			"maintenance_cost": "-",
+			"casting_time": "30 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (metal)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "college",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Metal"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 8
+								}
+							},
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "spell_prereq",
+										"sub_type": "college",
+										"has": true,
+										"qualifier": {
+											"compare": "contains",
+											"qualifier": "Metal"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 4
+										}
+									},
+									{
+										"type": "prereq_list",
+										"all": false,
+										"prereqs": [
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "Summon Earth Elemental"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											},
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "Summon Water Elemental"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											},
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "Summon Air Elemental"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											},
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "Summon Fire Elemental"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pFTg4xlbUgbGSxcLH",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "piyGko9hSPshXpJum"
+			},
+			"name": "Transmute Metal",
+			"reference": "PY91:28",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "6/cubic foot",
+			"maintenance_cost": "Half",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Alloy Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Create Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p5GtCmTc0N2MPerPN",
+			"source": {
+				"library": "/gcs_user_library",
+				"path": "Wyrdentia Personal Copy/Spells & Imbuements/All Approved Spells/Pyramid/Pyramid 91 Spells.spl",
+				"id": "pbWN92nqXnQhutHO9"
+			},
+			"name": "Walk Through Metal",
+			"reference": "PY91:28",
+			"tags": [
+				"Metal"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Metal"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "6",
+			"maintenance_cost": "6",
+			"casting_time": "1 sec",
+			"duration": "10 second",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "college",
+						"has": true,
+						"qualifier": {
+							"compare": "contains",
+							"qualifier": "Metal"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 4
 						}
 					}
 				]
@@ -1442,85 +5953,6 @@
 			"points": 1
 		},
 		{
-			"id": "ppM_v8abS-fZ1mDx8",
-			"source": {
-				"library": "/gcs_user_library",
-				"path": "Library/Magic/Magic Spells.spl",
-				"id": "pMYTaBY6554FanuS4"
-			},
-			"name": "Animate Machine",
-			"reference": "M177",
-			"tags": [
-				"Machine",
-				"Technological"
-			],
-			"difficulty": "iq/vh",
-			"college": [
-				"Technological"
-			],
-			"power_source": "Arcane",
-			"spell_class": "Regular",
-			"resist": "Will",
-			"casting_cost": "Varies",
-			"maintenance_cost": "Half",
-			"casting_time": "sec=cost",
-			"duration": "1 min",
-			"prereq_count": 15,
-			"prereqs": {
-				"type": "prereq_list",
-				"all": true,
-				"prereqs": [
-					{
-						"type": "spell_prereq",
-						"sub_type": "name",
-						"has": true,
-						"qualifier": {
-							"compare": "starts_with",
-							"qualifier": "machine control"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 1
-						}
-					},
-					{
-						"type": "prereq_list",
-						"all": false,
-						"prereqs": [
-							{
-								"type": "spell_prereq",
-								"sub_type": "name",
-								"has": true,
-								"qualifier": {
-									"compare": "is",
-									"qualifier": "animation"
-								},
-								"quantity": {
-									"compare": "at_least",
-									"qualifier": 1
-								}
-							},
-							{
-								"type": "spell_prereq",
-								"sub_type": "name",
-								"has": true,
-								"qualifier": {
-									"compare": "is",
-									"qualifier": "animate object"
-								},
-								"quantity": {
-									"compare": "at_least",
-									"qualifier": 1
-								}
-							}
-						]
-					}
-				]
-			},
-			"tech_level": "",
-			"points": 1
-		},
-		{
 			"id": "pRTfMECf3Cqd4U6ub",
 			"source": {
 				"library": "/gcs_user_library",
@@ -2146,65 +6578,6 @@
 					}
 				]
 			},
-			"points": 1
-		},
-		{
-			"id": "pAU9YROjTAjMETUZq",
-			"source": {
-				"library": "/gcs_user_library",
-				"path": "Library/Magic/Magic Spells.spl",
-				"id": "pIS6UQvkJIoT9I2Pz"
-			},
-			"name": "Awaken Computer",
-			"reference": "M178",
-			"tags": [
-				"Machine",
-				"Technological"
-			],
-			"difficulty": "iq/vh",
-			"college": [
-				"Technological"
-			],
-			"power_source": "Arcane",
-			"spell_class": "Regular",
-			"casting_cost": "8",
-			"maintenance_cost": "2",
-			"casting_time": "10 sec",
-			"duration": "1 hr",
-			"prereq_count": 10,
-			"prereqs": {
-				"type": "prereq_list",
-				"all": true,
-				"prereqs": [
-					{
-						"type": "spell_prereq",
-						"sub_type": "name",
-						"has": true,
-						"qualifier": {
-							"compare": "is",
-							"qualifier": "animation"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 1
-						}
-					},
-					{
-						"type": "spell_prereq",
-						"sub_type": "name",
-						"has": true,
-						"qualifier": {
-							"compare": "is",
-							"qualifier": "wisdom"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 1
-						}
-					}
-				]
-			},
-			"tech_level": "",
 			"points": 1
 		},
 		{

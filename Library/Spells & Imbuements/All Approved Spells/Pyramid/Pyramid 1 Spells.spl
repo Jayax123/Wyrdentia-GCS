@@ -1,0 +1,2031 @@
+{
+	"version": 5,
+	"rows": [
+		{
+			"id": "pbzhVxDrHKW-WNPhf",
+			"name": "Alcohol Tolerance",
+			"reference": "PY001:4",
+			"tags": [
+				"Body Control",
+				"Food",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control",
+				"Food",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1 (If the subject has Alcohol Intolerance the cost is 2)",
+			"maintenance_cost": "1",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (body control)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (food)"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p44BwWY4TToQ23MOz",
+			"name": "Alter Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "2-3",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "Analyze Poison"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						},
+						"same_power_source": true
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pRiYgduIxX_7MB7aB",
+			"name": "Analyze Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Information",
+			"resist": "Obscure Poison",
+			"casting_cost": "2",
+			"casting_time": "1 minute",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Detect Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "psejx0XJALNDhbBob",
+			"name": "Apply Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Detect Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pVmQqAPvaVfiNMWwW",
+			"name": "Decrease Potency",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Slow Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pm3VxHWRq4QbGpofn",
+			"name": "Extract Poison",
+			"reference": "PY001:5",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Varies",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pre-taEoLqGkpJLUW",
+			"name": "Glandular Rupture",
+			"reference": "PY001:6",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "5",
+			"casting_time": "3 sec",
+			"duration": "Instantaneous",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Poisoning"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pgVkVWeoN62ys6zkC",
+			"name": "Ignite Poison",
+			"reference": "PY001:6",
+			"tags": [
+				"Fire",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fire",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "HT",
+			"casting_cost": "1-5",
+			"casting_time": "1-5 sec",
+			"duration": "10 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Create Fire"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Shape Fire"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p93xlOihsvxXhfRT9",
+			"name": "Increase Potency",
+			"reference": "PY001:7",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Slow Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pO1X_uvNr0NQKqeQj",
+			"name": "Obscure Poison",
+			"reference": "PY001:7",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Analyze Poison, Detect Poison, and Seek Poison",
+			"casting_cost": "3",
+			"maintenance_cost": "1",
+			"casting_time": "5 sec",
+			"duration": "10 hours",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pcEnqNe3_tQPun5kf",
+			"name": "Phantasmal Poison",
+			"reference": "PY001:7",
+			"tags": [
+				"Illusion and Creation",
+				"Poison"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Illusion and Creation",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "4",
+			"maintenance_cost": "2",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Apply Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Phantom"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pRP6zNc9fzl169-w0",
+			"name": "Poison Cloud",
+			"reference": "PY001:7",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "1-5",
+			"maintenance_cost": "Same",
+			"casting_time": "1-5 sec",
+			"duration": "10 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Stench"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pN7HUqqMY8AJITdXc",
+			"name": "Poison Jet",
+			"reference": "PY001:8",
+			"tags": [
+				"Illusion and Creation",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1-3",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Water Jet"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 4
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pKYVH0645eCINAyBF",
+			"name": "Poison Touch",
+			"reference": "PY001:8",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Melee",
+			"casting_cost": "1-3",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "Until Resisted",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 6
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pqR5fY_yd9j8VAsPr",
+			"name": "Poisoning",
+			"reference": "PY001:8",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Resisted as normal for the poison",
+			"casting_cost": "3",
+			"casting_time": "5 sec",
+			"duration": "Instantaneous",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Venom Missile"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pzqehzmlVkckiUyTs",
+			"name": "Remove Hangover",
+			"reference": "PY001:8",
+			"tags": [
+				"Healing",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Healing",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (healing)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Alcohol Tolerance"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pQ8igi2t8BNxDO0a1",
+			"name": "Seek Poison",
+			"reference": "PY001:8",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Information",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pLGWoxPUxd9o7HYHE",
+			"name": "Slow Poison",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "Varies",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 Day",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Seek Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "peFo44p8LP6x6hYuj",
+			"name": "Sobriety",
+			"reference": "PY001:9",
+			"tags": [
+				"Healing",
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Healing",
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (healing)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Alcohol Tolerance"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pL_4lw3x7r23sfZYN",
+			"name": "Spit Venom",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "2",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pRHI1bzDEEmpPM-is",
+			"name": "Toxic Ball",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "2-6",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Poison Jet"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pHKsP6UYI3cQDD0yW",
+			"name": "Venom Missile",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"casting_cost": "2",
+			"casting_time": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Apply Poison"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pErvS0xQ3ycxEujur",
+			"name": "Venomous Intoxication",
+			"reference": "PY001:9",
+			"tags": [
+				"Poison"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Poison"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missle",
+			"resist": "HT",
+			"casting_cost": "4",
+			"maintenance_cost": "3",
+			"casting_time": "1 sec",
+			"duration": "1 hour",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (poison)"
+								}
+							}
+						]
+					},
+					{
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Alcohol Tolerance"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "Decrease Potency"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"same_power_source": true
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		}
+	]
+}

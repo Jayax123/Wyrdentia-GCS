@@ -1,0 +1,2241 @@
+{
+	"version": 5,
+	"rows": [
+		{
+			"id": "F27YUnP_aXsGZ6yLd",
+			"name": "Armor And Clothes",
+			"children": [
+				{
+					"id": "fBmBV1NUouJr2oLA8",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fQbzES76NXVMeDjYk"
+					},
+					"name": "Cheap",
+					"reference": "LT109",
+					"local_notes": "Armor, -1 DR",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "-0.6 CF"
+				},
+				{
+					"id": "fQXiL_H9cU_1ESNZ0",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fKNUjX75UEEerW0Yq"
+					},
+					"name": "Duplex Plate",
+					"reference": "LT110",
+					"local_notes": "+1 DR",
+					"cost_type": "to_base_cost",
+					"weight_type": "to_base_weight",
+					"tech_level": "4",
+					"cost": "+8 CF",
+					"weight": "x90%"
+				},
+				{
+					"id": "fVIL163lVJwfdAVfY",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fGj0pmtX8zpDyLXId"
+					},
+					"name": "Expert Tailoring",
+					"reference": "LT110",
+					"local_notes": "Gives opponents targeting you an additional -1 to target chinks in armor",
+					"cost_type": "to_base_cost",
+					"weight_type": "to_base_weight",
+					"tech_level": "1",
+					"cost": "+5 CF",
+					"weight": "x85%"
+				},
+				{
+					"id": "F3mGi0tBpNZ1zFhb8",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "FXbqXiROddtF4KS0r"
+					},
+					"name": "Face Protection",
+					"reference": "LT112",
+					"children": [
+						{
+							"id": "fiLGr81WSxPuIpO0e",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "f00KbiC57RcnfVk7E"
+							},
+							"name": "Brim",
+							"reference": "LT112",
+							"local_notes": "Protects face on 1/6 or 5/6 from above",
+							"cost": "+15%",
+							"weight": "+15%"
+						},
+						{
+							"id": "fHQG3OqJkqit166V-",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "ffY__F__KJZqXRA2o"
+							},
+							"name": "Cheek Guards",
+							"reference": "LT112",
+							"local_notes": "Covers Ears, Protects face on 3/6, Gives Hard of Hearing",
+							"cost": "+10%",
+							"weight": "+10%"
+						},
+						{
+							"id": "fCnpysyV4Bav2BHak",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "fCXMTWocjGv0UvX7o"
+							},
+							"name": "Cheek Guards",
+							"reference": "LT112",
+							"local_notes": "Covers Ears, Protects face on 3/6, Gives Hard of Hearing",
+							"cost": "+10%",
+							"weight": "+10%"
+						},
+						{
+							"id": "ff8k_UYv-BI5BflKv",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "fMRP8HefZlyt64uTs"
+							},
+							"name": "Cheek Guards",
+							"reference": "LT112",
+							"local_notes": "Protects face on 2/6",
+							"cost": "+10%",
+							"weight": "+10%"
+						},
+						{
+							"id": "fhjKmS99H-65Lgxpr",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "f_aRvUfodhS3_Vz8N"
+							},
+							"name": "Nasal",
+							"reference": "LT112",
+							"local_notes": "Protects face on 1/6",
+							"cost": "+5%",
+							"weight": "+5%"
+						},
+						{
+							"id": "fV-dm1J_vNJ0CIkbi",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "fRwERouw_5hFG9qyL"
+							},
+							"name": "Perforations",
+							"reference": "LT112",
+							"local_notes": "For helme that cover the ears. Reduces Hard of Hearing and Chink targetting penalty by 2 ",
+							"cost_type": "to_base_cost",
+							"cost": "+0.2 CF"
+						},
+						{
+							"id": "f9pF2J2Z7SvpilCPK",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "f0YyIPOyJZElECNgS"
+							},
+							"name": "Spectacles",
+							"reference": "LT112",
+							"local_notes": "Protects face on 1/6, No Peripheral Vision, Target eyes at -10",
+							"cost": "+5%",
+							"weight": "+5%"
+						},
+						{
+							"id": "fcAP0uCBLgTd3gAbH",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+								"id": "fmam5ZmgzOO_ti1Jw"
+							},
+							"name": "Visor",
+							"reference": "LT112",
+							"local_notes": "Protects face on 5/6. Hard of Hearing, No Peripheral Vision",
+							"cost": "+25%",
+							"weight": "+25%"
+						}
+					]
+				},
+				{
+					"id": "fD5ym4quugiLubdp8",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fPhNjVsLP9VwEzOZv"
+					},
+					"name": "Fluting",
+					"reference": "LT110",
+					"local_notes": "Plate, Scale, Lamellar",
+					"cost_type": "to_base_cost",
+					"weight_type": "to_base_weight",
+					"tech_level": "1",
+					"cost": "+4 CF",
+					"weight": "x90%"
+				},
+				{
+					"id": "Fwldg9JHd5CXRI1nQ",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "FC1flU71wiGecDnko"
+					},
+					"name": "For Hard Leather only",
+					"children": [
+						{
+							"id": "fJmO1kENAKw5GXdeO",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fWjYSe0oI0_gR9Qyk"
+							},
+							"name": "Dragonhide 1",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+37 CF",
+							"weight": "x1.25",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 1
+								}
+							]
+						},
+						{
+							"id": "fPsTfVkEzJoF7U30S",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "f4_D-uKJmf-sPtFh2"
+							},
+							"name": "Dragonhide 2",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+44 CF",
+							"weight": "x1.5",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 2
+								}
+							]
+						},
+						{
+							"id": "fj4xHpmU5FUygk4c-",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "ftC1P3dc26AH8_Fgv"
+							},
+							"name": "Dragonhide 3",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+52 CF",
+							"weight": "x1.75",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 3
+								}
+							]
+						},
+						{
+							"id": "fCiuKb8QsC2vWfov1",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "f4IDa-OY0LEOgLb-N"
+							},
+							"name": "Dragonhide 4",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+59 CF",
+							"weight": "x2",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 4
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "Furc6w01KsJomSbvZ",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "FaMKFOuYS7Hc8vf-x"
+					},
+					"name": "For Light Cloth armor only",
+					"children": [
+						{
+							"id": "fsylVMYN43CKulWyG",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fqNxCACSuiMzdX9T0"
+							},
+							"name": "Giant-Spider Silk",
+							"reference": "DF1:30",
+							"local_notes": "Allows this armor to be worn under other armor without -1 to DX for layering",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+99 CF",
+							"weight": "+0 lb",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 1
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "Fad3RPARYJ1XT-3e4",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "FTkYRY00F0aLxgqr9"
+					},
+					"name": "For Mail only",
+					"children": [
+						{
+							"id": "fKunqKgzjj8p5XNm-",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "ftlQYJ4b3tkKG7-E2"
+							},
+							"name": "Elven",
+							"reference": "DF1:30",
+							"cost_type": "to_base_cost",
+							"cost": "+3 CF",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"specialization": "crushing",
+									"amount": 2
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "Fqgk5P_-1Qw6IhpMW",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "F276iL90YqxgRRWGm"
+					},
+					"name": "For metal armor only",
+					"children": [
+						{
+							"id": "f5eDDuFTTGWJ_i7aY",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "f_8iyQxdRTIoFNi8t"
+							},
+							"name": "Meteoric",
+							"reference": "DF1:30",
+							"local_notes": "Immune to magic (see DF1 p. 27)",
+							"cost_type": "to_base_cost",
+							"cost": "+19 CF"
+						}
+					]
+				},
+				{
+					"id": "FhOWHJOizcathseD_",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "F84mCYiXZVPH4jlHO"
+					},
+					"name": "For Plate and Brigandine only",
+					"children": [
+						{
+							"id": "f0GUdld2gs6rulYIb",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fTbNUmij7WA_MbbbC"
+							},
+							"name": "Dwarven 1",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+1 CF",
+							"weight": "x1.2",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 1
+								}
+							]
+						},
+						{
+							"id": "fMiX9ALOKsTTBLxtp",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fS6YHpUG_rWJjvRTX"
+							},
+							"name": "Dwarven 2",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+2 CF",
+							"weight": "x1.4",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 2
+								}
+							]
+						},
+						{
+							"id": "fmmutRvyQ-VUnK_C8",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "feCaortmK7ogjF2T5"
+							},
+							"name": "Dwarven 3",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+3 CF",
+							"weight": "x1.6",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": 3
+								}
+							]
+						},
+						{
+							"id": "ff1w1c-HANA4fj7fY",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fPPN08Q_OOwaDJVMi"
+							},
+							"name": "Orichalcum",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+29 CF",
+							"weight": "x1/3"
+						},
+						{
+							"id": "fz3E-z33upg0aPAOL",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fp6w6sTS--5tIm5N9"
+							},
+							"name": "Spiked",
+							"reference": "DF1:30",
+							"local_notes": "Every turn, roll DX-4 to stab each enemy in close combat with you as a free action; success deals 1d-2 imp damage; In addition, anyone who strikes such armor with an unarmed attack takes this damage to the attacking body part — and if the attack is a bite, grapple, or anything under Slams, Tramples, and Overruns (DFX40), the attacker suffers 4 points of damage",
+							"tags": [
+								"Armor"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+2 CF"
+						}
+					]
+				},
+				{
+					"id": "Fh4OcaKkVYryjyexL",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "Fq2VwSw6Fs2SddBRc"
+					},
+					"name": "General",
+					"children": [
+						{
+							"id": "fj1NH6GR4SwVpbgu0",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fJrA8pe2fervvhNMa"
+							},
+							"name": "Ornate 1",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor",
+								"General",
+								"Shields",
+								"Weapons"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+1 CF",
+							"weight": "+0 lb",
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"amount": 1
+								}
+							]
+						},
+						{
+							"id": "f-vz4dJcr6wv4wObD",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fFclq_qV7732UNo7z"
+							},
+							"name": "Ornate 2",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor",
+								"General",
+								"Shields",
+								"Weapons"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+4 CF",
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"amount": 2
+								}
+							]
+						},
+						{
+							"id": "fke1CxvUCo2A2_qGf",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "ftj1WHzj1S-7xw-TH"
+							},
+							"name": "Ornate 3",
+							"reference": "DF1:30",
+							"tags": [
+								"Armor",
+								"General",
+								"Shields",
+								"Weapons"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+9 CF",
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"amount": 3
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "fZtNshuBLLlGbx17E",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fNaQS9NlVMM2T-l1C"
+					},
+					"name": "Hardened Steel",
+					"reference": "LT110",
+					"local_notes": "+1 DR",
+					"cost_type": "to_base_cost",
+					"tech_level": "4",
+					"cost": "+4 CF"
+				},
+				{
+					"id": "fdW5IgP8TbePhZIdk",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "ffSsTPYBq85b6lBvU"
+					},
+					"name": "Masterful Tailoring",
+					"reference": "LT110",
+					"local_notes": "Gives opponents targeting you an additional -1 to target chinks in armor",
+					"cost_type": "to_base_cost",
+					"weight_type": "to_base_weight",
+					"tech_level": "1",
+					"cost": "+29 CF",
+					"weight": "x70%"
+				},
+				{
+					"id": "fJyBcu1bAf-ZNjV6W",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "fxoryPzZonxU8SnQM"
+					},
+					"name": "Thieves’",
+					"reference": "DF1:30",
+					"local_notes": "Blackened; May not be Ornate; After adding this to your armor, edit the armor and enable the \"Ignore weight for skills\" checkbox",
+					"tags": [
+						"Armor"
+					],
+					"cost_type": "to_base_cost",
+					"cost": "+3 CF"
+				}
+			]
+		},
+		{
+			"id": "FgB_jTgYp8RQPpK8h",
+			"name": "Enchantments",
+			"children": [
+				{
+					"id": "fooREkVux9fdoSnAt",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fdfegZdhJXrhGJssJ"
+					},
+					"name": "Accuracy",
+					"reference": "DF1:30",
+					"local_notes": "@Projectile@",
+					"cost_type": "to_final_cost",
+					"cost": "+25",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "this_weapon",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fiv5KMoMlYCS2T7Rf",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fXVZ-hU_hOcobaUrA"
+					},
+					"name": "Accuracy",
+					"reference": "DF1:30",
+					"local_notes": "@Weapon@",
+					"cost_type": "to_final_cost",
+					"cost": "+5000",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "this_weapon",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "f7qg8wbyxh6H1cuXW",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fx_LrTj8UnzAM-Tl1"
+					},
+					"name": "Continual Light",
+					"reference": "DF1:30",
+					"local_notes": "light equal to torch",
+					"cost_type": "to_final_cost",
+					"cost": "+8000"
+				},
+				{
+					"id": "fcQWRdo8VlRBZVqEV",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "ft1LXplLcPnlYa4UB"
+					},
+					"name": "Defending Shield",
+					"reference": "DF1:30",
+					"cost_type": "to_final_cost",
+					"cost": "+10000",
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fDkuMVoaGk4qvWl-b",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fwFG7I0NZtd9_9D39"
+					},
+					"name": "Defending Weapon",
+					"reference": "DF1:30",
+					"cost_type": "to_final_cost",
+					"cost": "+10000",
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fbtI35xHDqaMPytZG",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "flsnwefbkyNITpJCA"
+					},
+					"name": "Deflect 1",
+					"reference": "DF1:30",
+					"cost_type": "to_final_cost",
+					"cost": "+2000",
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": 1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": 1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fa6rCJKjYwHXesygJ",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fdC2BYsfCtQRSTHTp"
+					},
+					"name": "Deflect 2",
+					"reference": "DF1:30",
+					"cost_type": "to_final_cost",
+					"cost": "+10000",
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": 2
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": 2
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": 2
+						}
+					]
+				},
+				{
+					"id": "fHmOfQ8nrBvlSVift",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fmGdANkSg4Dz6ieFr"
+					},
+					"name": "Flaming Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Melee Weapon@Follow-up: 2 fire",
+					"cost_type": "to_final_cost",
+					"cost": "+15400"
+				},
+				{
+					"id": "f-QdlpVKym_8hnHDr",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fSTFNJjphVpRbIGVD"
+					},
+					"name": "Flaming Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Projectile@Follow-up: 2 fire",
+					"cost_type": "to_final_cost",
+					"cost": "+75"
+				},
+				{
+					"id": "FqsxM_voL2qpfMG9y",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "Fi_HUkFH7DXSxm04N"
+					},
+					"name": "Fortify",
+					"reference": "DF1:30",
+					"local_notes": "Sorted by Location",
+					"children": [
+						{
+							"id": "FKFcqS_PawGHx2T_P",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "Fyf5e_ujhzzg3HHIk"
+							},
+							"name": "Arms",
+							"children": [
+								{
+									"id": "fz0uFYnAMF5Q5RFPR",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fKzBtvG5N8XJZUgop"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"arm"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fQK1gK0nKnKz5wkzl",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fWdNsF6ee1BkovuA9"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"arm"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "Fh1Tdr1-qW2Lhnl3K",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FhEer2f4uhACtgJlF"
+							},
+							"name": "Eyes",
+							"children": [
+								{
+									"id": "fmsF9OcpWs_2__wUb",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "frdY0RzAP3CkZGL3_"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"eye"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fZ1gsMc2DNamwcm_d",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fe17OXcowG3yGOqDg"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"eye"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FXrJeKq_bRDrtOzZQ",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FKMwj3j6eUhH__fbu"
+							},
+							"name": "Face",
+							"children": [
+								{
+									"id": "fBzn049XdBfilog8c",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fdI_lbuIRa-Gfajai"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"face"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fz9PhEWa6Z25W0QKT",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fF55iLBqqlu5mvG37"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"face"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FjWSMv_QZM9ze7giw",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FDehawxKjNT7kgziH"
+							},
+							"name": "Feet",
+							"children": [
+								{
+									"id": "fDTOO_f9fbgnostu4",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fAJReLPB9lSI4ZwKx"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"foot"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fKtm8TvtjbvaYfQU2",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fVGgjOeM4VFFkp1up"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"foot"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "F0jp2ytu_TY_yIzc7",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "F0J77dUqQo6xvjD69"
+							},
+							"name": "Groin",
+							"children": [
+								{
+									"id": "ftnPguuRhpO3OuypA",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "f1pdSmPxihaDPxTUo"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"groin"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "f7Mk-KWij2q4phXYV",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fQAQ_3UInapqdweSR"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"groin"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FQPb-AhlgptBLSQdM",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "F0ePWlfiPvxIH1GXG"
+							},
+							"name": "Hands",
+							"children": [
+								{
+									"id": "fhUcq3RN98OXoo8VX",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fwc_cnT7k0rWBzZIn"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"hand"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "f7dn6IFAO_40sFdZc",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fn3XI_Inh7exr9Hgr"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"hand"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FB8Qpn4FVW20jPzGv",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FFFa-49X-2im8W2Xx"
+							},
+							"name": "Head",
+							"children": [
+								{
+									"id": "ftz0OQjLys9Rt-wiW",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fzH8QsfUggbndVfII"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"skull"
+											],
+											"amount": 1
+										},
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"face"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fxvwHlfSTAVE37roH",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "ftTYpY3STe5muP-5Y"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"skull"
+											],
+											"amount": 2
+										},
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"face"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FuNNtmV8CJuNmyUF4",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FzfjTRekN9dVo9iI3"
+							},
+							"name": "Legs",
+							"children": [
+								{
+									"id": "fdFJcMOf9Q1G0-wKY",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fNvgeaEz3yPD-XGMy"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"leg"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "f1sNILq78oW5NspTk",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fDI60hyBmlRzTHkVH"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"leg"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FGAp7qjeiNwYXX2q7",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FpZnCZ5al8neQMFuW"
+							},
+							"name": "Neck",
+							"children": [
+								{
+									"id": "f3MLjWAuvMiRZKY6s",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "f8xxKVApYob0WEu4L"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"neck"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fqsTH0e7nV48Lu3Ri",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fR-HsmmvY6bYAwMj2"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"neck"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FIq7H1mW1gB3OAzPt",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "F32dH16N3Zb2jCOSz"
+							},
+							"name": "Skull",
+							"children": [
+								{
+									"id": "fQTxIW1wD5fA1C77j",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "f65c2UbMwhxVq6mvj"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"skull"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "fOHHp9C2oiFcyVsdf",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fl0HSyN3US1q3FSX9"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"skull"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						},
+						{
+							"id": "FrcQi5RpqU6gGLmfE",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+								"id": "FkYglvQ5pM9wFVpFQ"
+							},
+							"name": "Torso",
+							"children": [
+								{
+									"id": "fsS7mAqk0lEdIJz7f",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "flBUV5RSycVkezmKp"
+									},
+									"name": "Fortify 1",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+50",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"torso"
+											],
+											"amount": 1
+										}
+									]
+								},
+								{
+									"id": "f5f__o4B48iRfZPbQ",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+										"id": "fpl9Tyi3ED0IflNGY"
+									},
+									"name": "Fortify 2",
+									"reference": "DF1:30",
+									"cost_type": "to_final_cost",
+									"cost": "+4000",
+									"features": [
+										{
+											"type": "dr_bonus",
+											"locations": [
+												"torso"
+											],
+											"amount": 2
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "fuyGsH5wQv4l7BEGU",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fq7VSEfUWh4o92S46"
+					},
+					"name": "Icy Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Melee Weapon@Follow-up: 2 cold",
+					"cost_type": "to_final_cost",
+					"cost": "+15000"
+				},
+				{
+					"id": "f3MHb8yj77MROpZdD",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "f3zxT2ZhIg4zLrjH2"
+					},
+					"name": "Icy Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Projectile@Follow-up: 2 cold",
+					"cost_type": "to_final_cost",
+					"cost": "+75"
+				},
+				{
+					"id": "fBvwglvGy5TNLwEVJ",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fR-ZfHNuAHpR6kkn1"
+					},
+					"name": "Lightning Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Melee Weapon@Follow-up: 2 electrical",
+					"cost_type": "to_final_cost",
+					"cost": "+15300"
+				},
+				{
+					"id": "fdtZjkQ3EUhT1aKHh",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fAa19VMP-mOdHriyM"
+					},
+					"name": "Lightning Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Projectile@Follow-up: 2 electrical",
+					"cost_type": "to_final_cost",
+					"cost": "+75"
+				},
+				{
+					"id": "fP_3o5I-KSo5lNQy8",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fe0L6cXTIZv10XKuD"
+					},
+					"name": "Penetrating Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Melee Weapon, add Armor Divisor (2) manually@",
+					"cost_type": "to_final_cost",
+					"cost": "+5000"
+				},
+				{
+					"id": "fAwzpZCHrq3w9xces",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "fh38Cv0EIoyEGpt10"
+					},
+					"name": "Penetrating Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Missile Weapon, add Armor Divisor (2) manually@",
+					"cost_type": "to_final_cost",
+					"cost": "+10000"
+				},
+				{
+					"id": "fPD4j0uqI1jv_Drp8",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "f420Q5o5pQ-CwqslZ"
+					},
+					"name": "Penetrating Weapon",
+					"reference": "DF1:30",
+					"local_notes": "@Projectile, add Armor Divisor (2) manually@",
+					"cost_type": "to_final_cost",
+					"cost": "+25"
+				},
+				{
+					"id": "fvrcCgqE6nMKKQLT1",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Enchantments.eqm",
+						"id": "feObYQqnvzP-9991H"
+					},
+					"name": "Shatterproof",
+					"reference": "DF1:30",
+					"local_notes": "Unbreakable",
+					"cost_type": "to_final_cost",
+					"cost": "+8000"
+				}
+			]
+		},
+		{
+			"id": "Fr8_01D8xlJAh3222",
+			"name": "Size Modifier",
+			"children": [
+				{
+					"id": "FhXiJl39i-7NXQr9p",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 4 Equipment Modifiers.eqm",
+						"id": "FM0zJPKjKbytYbphr"
+					},
+					"name": "Armor And Clothing",
+					"reference": "DF4:8",
+					"children": [
+						{
+							"id": "f6--yPa57abUPE0y7",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fz1Y6TSD5_fkN7TTd"
+							},
+							"name": "Armor for Giants",
+							"cost_type": "to_final_cost",
+							"weight_type": "to_final_weight",
+							"cost": "x2",
+							"weight": "x2"
+						},
+						{
+							"id": "ft6ZHoGRCqWIajsrh",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 4 Equipment Modifiers.eqm",
+								"id": "fz1Y6TSD5_fkN7TTd"
+							},
+							"name": "SM -1",
+							"weight_type": "to_final_weight",
+							"cost": "+0",
+							"weight": "x1/2",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": -1
+								}
+							]
+						},
+						{
+							"id": "fhQYBblJK5RpePXd-",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 4 Equipment Modifiers.eqm",
+								"id": "ffw2hmdQRRAyN6C_A"
+							},
+							"name": "SM -2",
+							"weight_type": "to_final_weight",
+							"cost": "+0",
+							"weight": "x1/2",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": -2
+								}
+							]
+						},
+						{
+							"id": "ftGnYL_g0YDMB7ZsN",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 4 Equipment Modifiers.eqm",
+								"id": "fAbdIbkA7ErL1KhNf"
+							},
+							"name": "SM -4",
+							"weight_type": "to_final_weight",
+							"cost": "+0",
+							"weight": "x1/20",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": -3
+								}
+							]
+						},
+						{
+							"id": "f4vv8CtdHQfhfSqX6",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 4 Equipment Modifiers.eqm",
+								"id": "fQj-sLRFGVf4wbfAB"
+							},
+							"name": "SM -6",
+							"weight_type": "to_final_weight",
+							"cost": "+0",
+							"weight": "x1/100",
+							"features": [
+								{
+									"type": "dr_bonus",
+									"amount": -6
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "FM6e09QMdA_egy3Xy",
+					"name": "Weapons",
+					"children": [
+						{
+							"id": "fSnCVTlvbnVw8Ynqo",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fqYp4_M_uxbUd4PEJ"
+							},
+							"name": "Weapon For Giant",
+							"cost_type": "to_final_cost",
+							"weight_type": "to_final_weight",
+							"cost": "x1.5",
+							"weight": "x1.5",
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"percent": true,
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 50
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "FrPazAbsXbXhrDacw",
+			"name": "Weapons",
+			"children": [
+				{
+					"id": "fGjEBgr5IkhAZGsxc",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fTxWsfc1SX6iVxSwd"
+					},
+					"name": "Balanced",
+					"reference": "LT59",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+4 CF",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "this_weapon",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "f4-SxLxBuaPdLetS8",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fb4QuQgqwOVluhpQg"
+					},
+					"name": "Carrying Strap",
+					"reference": "LT36",
+					"local_notes": "For items 10 lbs or less",
+					"tech_level": "0",
+					"cost": "+1",
+					"weight": "+0.1 lb"
+				},
+				{
+					"id": "fXxASkqaXm74fsFPy",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fe_7_hLq73r6PKnIq"
+					},
+					"name": "Carrying Strap, Heavy",
+					"reference": "LT36",
+					"local_notes": "For items over 10 lbs",
+					"tech_level": "0",
+					"cost": "+5",
+					"weight": "+0.2 lb"
+				},
+				{
+					"id": "fzbk2e-SU5aINJ-Qs",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fQPRWL7wJr_qVtRvY"
+					},
+					"name": "Cheap",
+					"reference": "LT59",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "-0.6 CF"
+				},
+				{
+					"id": "fBziXrF0T-1iLCKxo",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "fAIR704yH7UOvfkfI"
+					},
+					"name": "Dwarven",
+					"reference": "DFA106",
+					"tags": [
+						"Weapons"
+					],
+					"cost_type": "to_base_cost",
+					"cost": "+4 CF",
+					"features": [
+						{
+							"type": "weapon_switch",
+							"selection_type": "this_weapon",
+							"switch_type": "unbalanced",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fL9NYc6z0bFQr3YEa",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fpisvHCKI9VsMMDmt"
+					},
+					"name": "Fine",
+					"reference": "LT59",
+					"local_notes": "Fencing weapons, knives, swords, and missile weapons.",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+3 CF",
+					"features": [
+						{
+							"type": "weapon_bonus",
+							"selection_type": "this_weapon",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fTHAOfrNZdrCLLg5r",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fNrHT3QVTC0023J22"
+					},
+					"name": "Fine",
+					"reference": "LT59",
+					"local_notes": "Other cutting melee or thrown weapons.",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+9 CF",
+					"features": [
+						{
+							"type": "weapon_bonus",
+							"selection_type": "this_weapon",
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "f38hgOxaUl6Lodw2u",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "f8QPHkHEI_5cpsPvO"
+					},
+					"name": "Fine",
+					"reference": "LT59",
+					"local_notes": "Projectiles, and crushing- or impaling-only melee or thrown weapons.",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+2 CF"
+				},
+				{
+					"id": "FZJlCQM4bmd_0UFRq",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "Ff6EbzrwadgYgZq9X"
+					},
+					"name": "For bow only",
+					"children": [
+						{
+							"id": "fakERPHe3wjMtibiQ",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fuzbrI5RilBBQto3B"
+							},
+							"name": "Elven",
+							"reference": "DFA106",
+							"local_notes": "Lets a bow shoot at +2 to ST for range and damage purposes without increasing its minimum ST (manually adjust Rated ST)",
+							"tags": [
+								"Weapons"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+16 CF",
+							"features": [
+								{
+									"type": "weapon_min_st_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Bow"
+									},
+									"amount": -2
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "FnAteWeR3PI9iAvqQ",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "Fixiuro7rzes3bNfJ"
+					},
+					"name": "For crossbow only",
+					"children": [
+						{
+							"id": "fvnQ01fzHVJRPcO-M",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fZm6CTTCK7pf3e_Ke"
+							},
+							"name": "Crossbow Sight",
+							"reference": "DFA113",
+							"local_notes": "Add +1 Acc (manually adjust)",
+							"tags": [
+								"Combat Accessories",
+								"Weapons"
+							],
+							"cost_type": "to_final_base_cost",
+							"weight_type": "to_final_base_weight",
+							"cost": "+100",
+							"weight": "+1 lb"
+						},
+						{
+							"id": "f_mwK1-R2GxStrWxo",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fo35cgJoyPdJmMRQR"
+							},
+							"name": "Crossbow Sling",
+							"reference": "DFA113",
+							"local_notes": "Totes a loaded crossbow hands free; Free action to sling",
+							"tags": [
+								"Combat Accessories",
+								"Weapons"
+							],
+							"cost_type": "to_final_base_cost",
+							"weight_type": "to_final_base_weight",
+							"cost": "+200",
+							"weight": "+2 lb"
+						}
+					]
+				},
+				{
+					"id": "FdwZ2y3QJ19UzcyUw",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "FD2fJ4Ujag3vLKkMk"
+					},
+					"name": "For metal weapons only",
+					"children": [
+						{
+							"id": "fra9PkdT1KkYwKohN",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fOj6injoBzJq4aqnm"
+							},
+							"name": "Meteoric",
+							"reference": "DFA106",
+							"local_notes": "Immune to magic",
+							"tags": [
+								"Weapons"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+19 CF"
+						},
+						{
+							"id": "fO66gBwrGTbjl_ztH",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fjYtKOcCWMvoM8skz"
+							},
+							"name": "Orichalcum",
+							"reference": "DFA106",
+							"local_notes": "Won't break; +2 to odds of breakage of non-orichalcum weapons parrying this weapon",
+							"tags": [
+								"Weapons"
+							],
+							"cost_type": "to_base_cost",
+							"cost": "+29 CF"
+						}
+					]
+				},
+				{
+					"id": "f7DLtn64_uQwcCbJM",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fBItEwbkEb49jZtAt"
+					},
+					"name": "Poorly Balanced",
+					"reference": "LT59",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "-0.6 CF",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "this_weapon",
+							"amount": -1
+						}
+					]
+				},
+				{
+					"id": "Fx0DlSsf7VRwr0DIk",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+						"id": "FahsWjIVqxk0yWCdi"
+					},
+					"name": "Shields",
+					"reference": "DF1:30",
+					"local_notes": "Dwarven, Meteoric, and Orichalcum are mutually exclusive",
+					"children": [
+						{
+							"id": "fpGnfYuxVXyJ8aJzl",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "f7DHihpSGIsR7OkJc"
+							},
+							"name": "Dwarven",
+							"reference": "DF1:30",
+							"local_notes": "Fireproof; Made from iron instead of wood",
+							"tags": [
+								"Shields"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+4 CF",
+							"weight": "x2",
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield Rush"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_bonus",
+									"selection_type": "this_weapon",
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield Bash"
+									},
+									"amount": 1
+								}
+							]
+						},
+						{
+							"id": "FTJQ_-j1xyjnVsZTc",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "FJMuBRBENBddiXEXR"
+							},
+							"name": "For Dwarven, Meteoric, or Orichalcum shields only",
+							"children": [
+								{
+									"id": "fAsJKxpZz-_KwAjGG",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+										"id": "fMZXtqwQ3-XYqzdJj"
+									},
+									"name": "Mirrored",
+									"reference": "DF1:30",
+									"local_notes": "Target of a reflected gaze gets +3 to resist",
+									"tags": [
+										"Shields"
+									],
+									"cost_type": "to_base_cost",
+									"cost": "+2 CF"
+								}
+							]
+						},
+						{
+							"id": "FZDOJl8uJmMTdjimF",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "FrjTkE8mY9lAA1xmq"
+							},
+							"name": "For Medium or Large Shields only",
+							"children": [
+								{
+									"id": "ffF40yYIwYhiwLFYA",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+										"id": "fow9884SUPt9sULEO"
+									},
+									"name": "Shield Lectern",
+									"reference": "DF1:30",
+									"tags": [
+										"Combat Accessories",
+										"Shields"
+									],
+									"cost_type": "to_final_cost",
+									"weight_type": "to_final_weight",
+									"cost": "+50",
+									"weight": "+2 lb"
+								}
+							]
+						},
+						{
+							"id": "FO2lkpPWpsOKq4pRh",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "FvrmaY8LL4RnmFIt7"
+							},
+							"name": "For non-Dwarven, -Meteoric, and -Orichalcum shields only",
+							"children": [
+								{
+									"id": "flNiBYLWEK9pPPTMA",
+									"source": {
+										"library": "/gcs_user_library",
+										"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+										"id": "f2Mh1OFk3F5UQZim5"
+									},
+									"name": "Mirrored",
+									"reference": "DF1:30",
+									"local_notes": "Target of a reflected gaze gets +3 to resist",
+									"tags": [
+										"Shields"
+									],
+									"cost_type": "to_base_cost",
+									"cost": "+6 CF"
+								}
+							]
+						},
+						{
+							"id": "fcpaGQDt0eKQ6zmsZ",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fiwStdsKa4EUjN8Ef"
+							},
+							"name": "Meteoric",
+							"reference": "DF1:30",
+							"local_notes": "Fireproof; Immune to magic",
+							"tags": [
+								"Shields"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+99 CF",
+							"weight": "x2",
+							"features": [
+								{
+									"type": "weapon_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield Rush"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_bonus",
+									"selection_type": "this_weapon",
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield Bash"
+									},
+									"amount": 1
+								}
+							]
+						},
+						{
+							"id": "fuT7CRaeYvdLSFB9K",
+							"source": {
+								"library": "/gcs_user_library",
+								"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Dungeon Fantasy 1 Equipment Modifiers.eqm",
+								"id": "fdK4odr1mjscjid-t"
+							},
+							"name": "Orichalcum",
+							"reference": "DF1:30",
+							"local_notes": "Fireproof; +2 to odds of breakage of non-Orichalcum weapons parrying a Shield Bash or Shield Rush",
+							"tags": [
+								"Shields"
+							],
+							"cost_type": "to_base_cost",
+							"weight_type": "to_base_weight",
+							"cost": "+149 CF",
+							"weight": "x2/3"
+						}
+					]
+				},
+				{
+					"id": "fnr6Id80U-vbvePbd",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fM-fb39MJmA4C2FZy"
+					},
+					"name": "Silver",
+					"reference": "LT59",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+19 CF"
+				},
+				{
+					"id": "fI6b251nDcb3DPO1X",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fU0HQQfztaqDVgEvI"
+					},
+					"name": "Silver Coated",
+					"reference": "LT59",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+2 CF"
+				},
+				{
+					"id": "frydy1MHwbkUCkCBF",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fwqOjkYUgiiyDgL-K"
+					},
+					"name": "Very Fine",
+					"reference": "LT59",
+					"local_notes": "Crushing-only melee and thrown weapons:.",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+14 CF"
+				},
+				{
+					"id": "fJGy2FLy3wV182CsN",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "fsgT5NYRqc1aTNgqD"
+					},
+					"name": "Very Fine",
+					"reference": "LT59",
+					"local_notes": "Fencing weapons, knives, and swords.",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+19 CF",
+					"features": [
+						{
+							"type": "weapon_bonus",
+							"selection_type": "this_weapon",
+							"amount": 2
+						}
+					]
+				},
+				{
+					"id": "frKQJn1AZpe07GiYQ",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Wyrdentia Personal Copy/Equipment/Equipment Modifiers/Low Tech Equipment Modifiers.eqm",
+						"id": "f2uIDkDrEczUlSaqJ"
+					},
+					"name": "Very Fine",
+					"reference": "LT59",
+					"local_notes": "Other melee or thrown weapons, and projectiles.",
+					"cost_type": "to_base_cost",
+					"tech_level": "0",
+					"cost": "+49 CF",
+					"features": [
+						{
+							"type": "weapon_bonus",
+							"selection_type": "this_weapon",
+							"amount": 2
+						}
+					]
+				}
+			]
+		}
+	]
+}

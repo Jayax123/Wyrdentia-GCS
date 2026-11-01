@@ -11,8 +11,7 @@
 	],
 	"profile": {
 		"name": "Example Character",
-		"player_name": "Jayax",
-		"portrait": ""
+		"player_name": "Jayax"
 	},
 	"settings": {
 		"page": {
@@ -23,16 +22,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"spells",
-			"equipment",
-			"other_equipment",
-			"notes"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1.25
+							},
+							{
+								"type": "column",
+								"weight": 1.3,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -70,8 +238,9 @@
 			{
 				"id": "will",
 				"type": "integer",
+				"placement": "secondary",
 				"name": "Will",
-				"base": "$iq",
+				"base": "10",
 				"cost_per_point": 5
 			},
 			{
@@ -84,9 +253,10 @@
 			{
 				"id": "per",
 				"type": "integer",
+				"placement": "secondary",
 				"name": "Per",
 				"full_name": "Perception",
-				"base": "$iq",
+				"base": "10",
 				"cost_per_point": 5
 			},
 			{
@@ -270,9 +440,12 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
-						"state": "",
-						"value": "-1000000000000",
-						"ops": []
+						"state": "Normal",
+						"value": "Math.ceil($will - ($will / 3))"
+					},
+					{
+						"state": "Mental Fatigue",
+						"value": "$will"
 					}
 				]
 			}
@@ -470,7 +643,9 @@
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
 		"hide_unused_weapon_columns": true,
-		"show_spell_adj": true
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
 	},
 	"attributes": [
 		{
@@ -606,12 +781,67 @@
 			}
 		}
 	],
-	"traits": [],
-	"skills": [],
-	"equipment": [],
-	"other_equipment": [],
+	"traits": [
+		{
+			"id": "T1cuBZBNlcMXhQ0b7",
+			"name": "Race (Replace With Racial Template)",
+			"ancestry": "Human",
+			"container_type": "ancestry",
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "Te3Kk7w2eg5hN5vwg",
+			"name": "Quirk",
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "Twl6sKkfrFGosQ0h6",
+			"name": "Perks",
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "TVLeow1BPFEC2pEhm",
+			"name": "Other",
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "TNumDDsV8Zeu6MdgF",
+			"name": "Disadvantages",
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "TRhVnO74mKGylmKhx",
+			"name": "Attributes",
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "T2-m1lHtsMipA3NcV",
+			"name": "Advantages",
+			"calc": {
+				"points": 0
+			}
+		}
+	],
+	"notes": [
+		{
+			"id": "n8P7dOdZUGcjPZDpJ",
+			"markdown": "### Backstory\nYou may write your backstory here or send it to me on a seperate doc its up to you."
+		}
+	],
 	"created_date": "2026-08-19T16:44:01-04:00",
-	"modified_date": "2026-09-16T23:27:05-04:00",
+	"modified_date": "2026-10-24T22:38:07-04:00",
 	"calc": {
 		"swing": "1d",
 		"thrust": "1d-2",
